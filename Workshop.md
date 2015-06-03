@@ -30,3 +30,12 @@
 ### Export settings for Makerbot 2X:
   - Studs +4
   - Holes +3
+
+### ToDo
+- [ ] think about workshop
+- [ ] Design Flyers
+- [ ] Print Flyers (copyprint @ ernst reuter platz)
+- [ ] Get LEGO (Pick a brick or Amazon delivery)
+- [ ] Print eyes for robosnail giveaways
+- [ ] Design poster
+- [ ] Print poster (@ copyprint?)
