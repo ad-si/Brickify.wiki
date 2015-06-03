@@ -27,6 +27,6 @@
 
 4. Handout RoboSnail to the participants
 
-Export settings for Makerbot 2X:
-Studs +4
-Holes +3
+### Export settings for Makerbot 2X:
+  - Studs +4
+  - Holes +3
