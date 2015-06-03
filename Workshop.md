@@ -32,10 +32,11 @@
   - Holes +3
 
 ### ToDo
-- [ ] think about workshop
-- [ ] Design Flyers
+- [ ] refine workshop: Adrian
+- [ ] presentation (for workshop & bp): Arthur
+- [ ] Design Flyers: Arthur
 - [ ] Print Flyers (copyprint @ ernst reuter platz)
 - [ ] Get LEGO (Pick a brick or Amazon delivery)
 - [ ] Print eyes for robosnail giveaways
-- [ ] Design poster
+- [ ] Design poster: Stefan
 - [ ] Print poster (@ copyprint?)
